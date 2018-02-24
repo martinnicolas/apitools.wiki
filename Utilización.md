@@ -1,1 +1,1 @@
-Para crear una nueva API RESTFul ejecute api_create /path/to/app. Esto creará un nuevo proyecto para NetBeans 8.0.2, en la ruta especificada. Abra el proyecto con NetBeans, ejecutar clean and build, y luego run. 
+Para crear una nueva API RESTFul ejecute api_create /path/to/app. Esto creará un nuevo proyecto para **NetBeans 8.0.2**, en la ruta especificada. Abra el proyecto con **NetBeans**, ejecutar clean and build, y luego run. 
