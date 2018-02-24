@@ -1,1 +1,1 @@
-Para instalar **apitools** ejecute **api_create_installer**.
+Para instalar **apitools** ejecute cd /path/to/apitools, con la ruta del repositorio clonado de apitools o la del directorio descargardo y descomprimido desde github. Ejecute **api_create_installer**.
